@@ -1,0 +1,6 @@
+{
+  "name": "Dean Office Management System – FSIT",
+  "description": "Centralized institutional management system for the Office of the Dean, Faculty of Science and Information Technology (FSIT), Daffodil International University (DIU), integrated with Google Drive, Google Sheets, and Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
